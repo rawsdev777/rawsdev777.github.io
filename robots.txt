@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://devraws.is-a.dev/sitemap.xml
