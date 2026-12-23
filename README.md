@@ -37,14 +37,18 @@ favicon.svg     site ikonu
 og-image.png    paylaşım görseli (1200×630)
 robots.txt      arama motorları
 sitemap.xml     site haritası
-CNAME           özel alan adı (GitHub Pages)
 .nojekyll       Jekyll işlemesini kapatır
 ```
 
 ## Yayın
 
-GitHub Pages üzerinde 7/24 ücretsiz yayınlanır. Özel alan adı: `devraws.is-a.dev`.
-DNS: `devraws.is-a.dev` → `CNAME` → `<kullanıcı>.github.io`.
+- **Canlı adres:** https://rawsdev777.github.io/ (GitHub Pages, ücretsiz, 7/24)
+- **Özel alan adı:** `devraws.is-a.dev` — başvuru: [is-a-dev/register#67349](https://github.com/is-a-dev/register/pull/67349)
+- DNS kaydı: `devraws.is-a.dev` → `CNAME` → `rawsdev777.github.io`
+
+Alan adı başvurusu onaylandığında GitHub Pages "Custom domain" ayarı `devraws.is-a.dev` yapılır,
+kök dizine `CNAME` dosyası eklenir ve HTTPS zorlanır. Ardından canonical/OG adresleri de
+`https://devraws.is-a.dev/` olarak güncellenir.
 
 ## Not
 
